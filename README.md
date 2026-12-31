@@ -177,3 +177,25 @@ The project demonstrates basic Linux server administration, remote server manage
 **Computer Engineering Student**
 
 Interested in Linux System Administration, DevOps, Cloud Computing, and Cybersecurity.
+
+
+## Project Screenshots
+
+### 1. Nginx Service Status
+![Nginx Status](screenshots/nginx-status.png)
+
+### 2. HTTP 200 Response
+![HTTP 200](screenshots/http-200.png)
+
+### 3. Website Deployment
+![Website](screenshots/website-browser.png)
+
+### 4. SSH Remote Connection
+![SSH Connection](screenshots/ssh-connection.png)
+
+### 5. SCP File Transfer
+![SCP Transfer](screenshots/scp-transfer.png)
+
+### 6. Deployed HTML Page
+![Deployed Page](screenshots/deployed-page.png)
+
