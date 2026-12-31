@@ -182,20 +182,17 @@ Interested in Linux System Administration, DevOps, Cloud Computing, and Cybersec
 ## Project Screenshots
 
 ### 1. Nginx Service Status
-![Nginx Status](screenshots/nginx-status.png)
+![Nginx Status](screenshots/Screenshot 2026-12-31 093031.png)
 
 ### 2. HTTP 200 Response
-![HTTP 200](screenshots/http-200.png)
+![HTTP 200](Screenshot 2026-12-31 093240.png)
 
 ### 3. Website Deployment
-![Website](screenshots/website-browser.png)
+![Website](Screenshot 2026-12-31 093350.png)
 
-### 4. SSH Remote Connection
-![SSH Connection](screenshots/ssh-connection.png)
-
-### 5. SCP File Transfer
-![SCP Transfer](screenshots/scp-transfer.png)
+### 4. SCP File Transfer
+![SCP Transfer](creenshot 2026-12-31 093748.png)
 
 ### 6. Deployed HTML Page
-![Deployed Page](screenshots/deployed-page.png)
+![Deployed Page](Screenshot 2026-12-31 093748.png)
 
